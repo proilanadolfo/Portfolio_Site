@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Sample spreadsheet screenshot">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0d10"/>
+      <stop offset="50%" stop-color="#0f141d"/>
+      <stop offset="100%" stop-color="#0b0d10"/>
+    </linearGradient>
+    <radialGradient id="a" cx="18%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b" cx="85%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.30"/>
+      <stop offset="70%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151a22" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0f1318" stop-opacity="0.78"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#a)"/>
+  <rect width="1200" height="800" fill="url(#b)"/>
+
+  <rect x="70" y="70" width="1060" height="660" rx="34" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.10" filter="url(#shadow)"/>
+
+  <rect x="104" y="108" width="992" height="62" rx="18" fill="#0f1318" opacity="0.60"/>
+  <rect x="128" y="132" width="210" height="14" rx="7" fill="#eef2f7" opacity="0.16"/>
+  <rect x="360" y="132" width="160" height="14" rx="7" fill="#eef2f7" opacity="0.10"/>
+  <rect x="540" y="132" width="120" height="14" rx="7" fill="#eef2f7" opacity="0.10"/>
+
+  <rect x="104" y="190" width="992" height="510" rx="26" fill="#0f1318" opacity="0.52"/>
+
+  <!-- grid -->
+  <g opacity="0.16" stroke="#eef2f7" stroke-width="1">
+    <path d="M140 230H1060"/>
+    <path d="M140 270H1060"/>
+    <path d="M140 310H1060"/>
+    <path d="M140 350H1060"/>
+    <path d="M140 390H1060"/>
+    <path d="M140 430H1060"/>
+    <path d="M140 470H1060"/>
+    <path d="M140 510H1060"/>
+    <path d="M140 550H1060"/>
+    <path d="M140 590H1060"/>
+    <path d="M140 630H1060"/>
+
+    <path d="M220 210V690"/>
+    <path d="M380 210V690"/>
+    <path d="M560 210V690"/>
+    <path d="M720 210V690"/>
+    <path d="M900 210V690"/>
+  </g>
+
+  <!-- header row -->
+  <rect x="140" y="210" width="920" height="40" rx="12" fill="#0b0d10" opacity="0.22"/>
+  <rect x="162" y="223" width="120" height="14" rx="7" fill="#eef2f7" opacity="0.14"/>
+  <rect x="320" y="223" width="140" height="14" rx="7" fill="#eef2f7" opacity="0.12"/>
+  <rect x="504" y="223" width="110" height="14" rx="7" fill="#eef2f7" opacity="0.12"/>
+  <rect x="662" y="223" width="120" height="14" rx="7" fill="#eef2f7" opacity="0.12"/>
+  <rect x="842" y="223" width="150" height="14" rx="7" fill="#eef2f7" opacity="0.12"/>
+
+  <!-- highlight rows -->
+  <rect x="140" y="310" width="920" height="40" rx="12" fill="#22c55e" opacity="0.10" stroke="#22c55e" stroke-opacity="0.22"/>
+  <rect x="140" y="470" width="920" height="40" rx="12" fill="#7c3aed" opacity="0.10" stroke="#7c3aed" stroke-opacity="0.22"/>
+
+  <!-- pills -->
+  <rect x="930" y="323" width="110" height="16" rx="8" fill="#22c55e" opacity="0.22"/>
+  <rect x="930" y="483" width="110" height="16" rx="8" fill="#7c3aed" opacity="0.22"/>
+</svg>

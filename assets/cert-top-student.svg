@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Top Student Award">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf7ff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.85"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <pattern id="grain" width="120" height="120" patternUnits="userSpaceOnUse">
+      <circle cx="18" cy="22" r="1.1" fill="#0b1220" opacity="0.03"/>
+      <circle cx="64" cy="58" r="1.2" fill="#0b1220" opacity="0.03"/>
+      <circle cx="98" cy="94" r="1.3" fill="#0b1220" opacity="0.03"/>
+      <circle cx="32" cy="96" r="1.0" fill="#0b1220" opacity="0.03"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="800" fill="#0b0d10"/>
+
+  <rect x="120" y="90" width="960" height="620" rx="28" fill="url(#paper)" filter="url(#shadow)"/>
+  <rect x="120" y="90" width="960" height="620" rx="28" fill="url(#grain)" opacity="0.55"/>
+
+  <!-- ribbon -->
+  <path d="M220 98h760l-34 68H254z" fill="#7c3aed" opacity="0.10"/>
+  <path d="M240 115h720l-26 50H266z" fill="#7c3aed" opacity="0.14"/>
+
+  <text x="600" y="210" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="54" fill="url(#ink)" font-weight="700">
+    Top Student Award
+  </text>
+  <text x="600" y="252" text-anchor="middle" font-family="Space Mono, ui-monospace, monospace" font-size="18" fill="#334155" opacity="0.9">
+    (Sample preview  replace with your actual award photo)
+  </text>
+
+  <!-- medal -->
+  <g transform="translate(600 360)">
+    <path d="M-44 -110h40l24 70h-40z" fill="#7c3aed" opacity="0.22"/>
+    <path d="M4 -110h40l-24 70h-40z" fill="#22c55e" opacity="0.18"/>
+    <circle cx="0" cy="0" r="84" fill="url(#gold)" opacity="0.92"/>
+    <circle cx="0" cy="0" r="64" fill="#0b1220" opacity="0.10"/>
+    <text x="0" y="16" text-anchor="middle" font-family="Space Mono, ui-monospace, monospace" font-size="38" fill="#0b1220" font-weight="700" opacity="0.9">#1</text>
+  </g>
+
+  <text x="600" y="520" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="34" fill="#0b1220" opacity="0.95">
+    Proilan Adolfo
+  </text>
+  <text x="600" y="560" text-anchor="middle" font-family="Space Mono, ui-monospace, monospace" font-size="16" fill="#0b1220" opacity="0.55">
+    Bukidnon State University " BSIT
+  </text>
+
+  <rect x="260" y="620" width="680" height="2" rx="1" fill="#0b1220" opacity="0.14"/>
+  <text x="600" y="650" text-anchor="middle" font-family="Space Mono, ui-monospace, monospace" font-size="14" fill="#0b1220" opacity="0.50">
+    Awarded for outstanding academic performance
+  </text>
+</svg>
+

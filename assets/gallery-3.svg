@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Sample inbox and tasks screenshot">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0d10"/>
+      <stop offset="55%" stop-color="#0f151f"/>
+      <stop offset="100%" stop-color="#0b0d10"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="22%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="75%" cy="78%" r="60%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.20"/>
+      <stop offset="70%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151a22" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0f1318" stop-opacity="0.78"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#g1)"/>
+  <rect width="1200" height="800" fill="url(#g2)"/>
+
+  <rect x="78" y="68" width="1044" height="664" rx="34" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.10" filter="url(#shadow)"/>
+
+  <!-- top bar -->
+  <rect x="110" y="104" width="980" height="64" rx="20" fill="#0f1318" opacity="0.58"/>
+  <rect x="138" y="128" width="240" height="14" rx="7" fill="#eef2f7" opacity="0.14"/>
+  <rect x="840" y="124" width="210" height="22" rx="11" fill="#7c3aed" opacity="0.18" stroke="#7c3aed" stroke-opacity="0.32"/>
+
+  <!-- columns -->
+  <rect x="110" y="190" width="430" height="510" rx="26" fill="#0f1318" opacity="0.52"/>
+  <rect x="560" y="190" width="530" height="510" rx="26" fill="#0f1318" opacity="0.52"/>
+
+  <!-- inbox list -->
+  <rect x="142" y="222" width="366" height="50" rx="18" fill="#0b0d10" opacity="0.22"/>
+  <rect x="164" y="240" width="230" height="12" rx="6" fill="#eef2f7" opacity="0.14"/>
+  <rect x="164" y="258" width="180" height="10" rx="5" fill="#eef2f7" opacity="0.09"/>
+
+  <rect x="142" y="284" width="366" height="50" rx="18" fill="#22c55e" opacity="0.10" stroke="#22c55e" stroke-opacity="0.22"/>
+  <rect x="164" y="302" width="260" height="12" rx="6" fill="#eef2f7" opacity="0.14"/>
+  <rect x="164" y="320" width="200" height="10" rx="5" fill="#eef2f7" opacity="0.09"/>
+
+  <rect x="142" y="346" width="366" height="50" rx="18" fill="#0b0d10" opacity="0.18"/>
+  <rect x="164" y="364" width="240" height="12" rx="6" fill="#eef2f7" opacity="0.12"/>
+  <rect x="164" y="382" width="210" height="10" rx="5" fill="#eef2f7" opacity="0.08"/>
+
+  <rect x="142" y="408" width="366" height="50" rx="18" fill="#7c3aed" opacity="0.10" stroke="#7c3aed" stroke-opacity="0.22"/>
+  <rect x="164" y="426" width="210" height="12" rx="6" fill="#eef2f7" opacity="0.14"/>
+  <rect x="164" y="444" width="260" height="10" rx="5" fill="#eef2f7" opacity="0.09"/>
+
+  <!-- tasks board -->
+  <rect x="592" y="222" width="466" height="94" rx="22" fill="#0b0d10" opacity="0.22"/>
+  <rect x="620" y="246" width="220" height="12" rx="6" fill="#eef2f7" opacity="0.14"/>
+  <rect x="620" y="270" width="320" height="10" rx="5" fill="#eef2f7" opacity="0.09"/>
+
+  <rect x="592" y="336" width="466" height="118" rx="22" fill="#0b0d10" opacity="0.18"/>
+  <rect x="620" y="362" width="240" height="12" rx="6" fill="#eef2f7" opacity="0.12"/>
+  <rect x="620" y="386" width="360" height="10" rx="5" fill="#eef2f7" opacity="0.08"/>
+  <rect x="620" y="408" width="280" height="10" rx="5" fill="#eef2f7" opacity="0.08"/>
+  <rect x="938" y="362" width="96" height="18" rx="9" fill="#22c55e" opacity="0.20"/>
+
+  <rect x="592" y="472" width="466" height="202" rx="22" fill="#0b0d10" opacity="0.18"/>
+  <rect x="620" y="500" width="210" height="12" rx="6" fill="#eef2f7" opacity="0.12"/>
+  <rect x="620" y="524" width="380" height="10" rx="5" fill="#eef2f7" opacity="0.08"/>
+  <rect x="620" y="546" width="350" height="10" rx="5" fill="#eef2f7" opacity="0.08"/>
+  <rect x="620" y="568" width="300" height="10" rx="5" fill="#eef2f7" opacity="0.08"/>
+  <rect x="914" y="500" width="120" height="18" rx="9" fill="#7c3aed" opacity="0.18"/>
+</svg>

@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Portfolio — VA / Online Work" />
+    <title>Proilan Adolfo — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Fraunces:opsz,wght@9..144,400;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="header">
+      <div class="container header__inner">
+        <a class="brand" href="#top" aria-label="Go to top">
+          <span class="brand__mark" aria-hidden="true">◆</span>
+          <span class="brand__name">Proilan Adolfo</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button class="nav__toggle" type="button" data-nav-toggle aria-controls="navMenu" aria-expanded="false">
+            <span class="nav__toggleText">Menu</span>
+            <span class="nav__toggleIcon" aria-hidden="true"></span>
+          </button>
+          <div class="nav__menu" id="navMenu" data-nav-menu>
+            <a class="nav__link" href="#about">About</a>
+            <a class="nav__link" href="#skills">Tech Stack</a>
+            <a class="nav__link" href="#experience">Experience</a>
+            <a class="nav__link" href="#projects">Projects</a>
+            <a class="nav__link" href="#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow">Available for VA / Online Work</p>
+            <h1 class="hero__title">Proilan Adolfo</h1>
+            <p class="hero__subtitle">Virtual Assistant • Admin Support • Data Entry • Research</p>
+            <p class="hero__blurb">
+              I’m a 4th-year BSIT student at Bukidnon State University. I’m currently open for online work to support my
+              allowance while building real-world experience. I’m dependable, quick to learn, and detail-oriented.
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#contact">Hire me</a>
+              <a class="btn btn--ghost" href="#projects">View work</a>
+            </div>
+
+            <div class="meta">
+              <div class="meta__item">
+                <span class="meta__label">Location</span>
+                <span class="meta__value">Northern Mindanao, PH (remote)</span>
+              </div>
+              <div class="meta__item">
+                <span class="meta__label">Email</span>
+                <a class="meta__value link" href="mailto:you@email.com">proilanadolfo@gmail.com</a>
+              </div>
+              <div class="meta__item">
+                <span class="meta__label">Links</span>
+                <span class="meta__value meta__links">
+                  <a class="link" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+                  <span class="sep" aria-hidden="true">/</span>
+                  <a class="link" href="#" target="_blank" rel="noreferrer">Upwork</a>
+                  <span class="sep" aria-hidden="true">/</span>
+                  <a class="link" href="#" target="_blank" rel="noreferrer">Google Drive CV</a>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero__card" aria-label="Quick profile card">
+            <div class="card">
+              <div class="card__top">
+                <img class="avatar" src="./assets/profile.svg" alt="Proilan Adolfo profile photo" />
+                <div>
+                  <p class="card__name">Proilan Adolfo</p>
+                  <p class="card__role">BSIT Student • Open for Work</p>
+                </div>
+              </div>
+              <div class="card__stats">
+                <div class="stat">
+                  <p class="stat__num">24h</p>
+                  <p class="stat__label">Response time</p>
+                </div>
+                <div class="stat">
+                  <p class="stat__num">20+</p>
+                  <p class="stat__label">Tasks / week</p>
+                </div>
+                <div class="stat">
+                  <p class="stat__num">A+</p>
+                  <p class="stat__label">Attention to detail</p>
+                </div>
+              </div>
+              <div class="card__actions">
+                <a class="btn btn--primary btn--wide" href="#contact">Let’s talk</a>
+                <button class="btn btn--ghost btn--wide" type="button" data-copy-email data-email="you@email.com">
+                  Copy email
+                </button>
+              </div>
+              <p class="card__hint" role="status" aria-live="polite" data-toast></p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">About</h2>
+            <p class="section__subtitle">Short intro and what you can expect working with me.</p>
+          </div>
+
+          <div class="grid2">
+            <div class="panel">
+              <p>
+                Hi! I’m <strong>Proilan Adolfo</strong>, a 4th-year BSIT student at Bukidnon State University. I’m open to
+                online work as a Virtual Assistant to support my allowance while gaining hands-on experience.
+              </p>
+              <p>
+                I can help with admin support, data entry, web research, document formatting, and keeping tasks organized.
+                I’m easy to communicate with, I follow instructions well, and I take deadlines seriously.
+              </p>
+            </div>
+            <div class="panel panel--soft">
+              <ul class="checklist">
+                <li>Inbox + calendar management</li>
+                <li>Data entry, cleanup, and reporting</li>
+                <li>Lead research + list building</li>
+                <li>Social media scheduling + captions</li>
+                <li>Docs, SOPs, and task tracking</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section section--alt">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Tech Stack / Tools</h2>
+            <p class="section__subtitle">Tools I use daily (customize this list).</p>
+          </div>
+
+          <div class="chips" role="list">
+            <button class="chip is-active" type="button" data-filter="all">All</button>
+            <button class="chip" type="button" data-filter="admin">Admin</button>
+            <button class="chip" type="button" data-filter="content">Content</button>
+            <button class="chip" type="button" data-filter="ops">Ops</button>
+          </div>
+
+          <div class="cards" data-filter-grid>
+            <article class="mini" data-tags="admin ops">
+              <h3 class="mini__title">Google Workspace</h3>
+              <p class="mini__text">Docs, Sheets, Drive, Calendar, Gmail.</p>
+            </article>
+            <article class="mini" data-tags="ops">
+              <h3 class="mini__title">Notion / Trello</h3>
+              <p class="mini__text">Task boards, SOPs, dashboards.</p>
+            </article>
+            <article class="mini" data-tags="content">
+              <h3 class="mini__title">Canva</h3>
+              <p class="mini__text">Simple posts, thumbnails, quick edits.</p>
+            </article>
+            <article class="mini" data-tags="admin">
+              <h3 class="mini__title">Spreadsheets</h3>
+              <p class="mini__text">Cleanup, tracking, basic formulas.</p>
+            </article>
+            <article class="mini" data-tags="ops admin">
+              <h3 class="mini__title">Research</h3>
+              <p class="mini__text">Lead lists, competitors, market notes.</p>
+            </article>
+            <article class="mini" data-tags="content ops">
+              <h3 class="mini__title">Scheduling</h3>
+              <p class="mini__text">Content calendar + weekly planning.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Experience</h2>
+            <p class="section__subtitle">Timeline-style, minimal and easy to scan.</p>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline__item">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <div class="timeline__row">
+                  <h3 class="timeline__title">Virtual Assistant (Freelance)</h3>
+                  <span class="timeline__meta">2025 — Present</span>
+                </div>
+                <p class="timeline__text">Admin support, research, documentation, and weekly reporting.</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <div class="timeline__row">
+                  <h3 class="timeline__title">Customer Support / Admin</h3>
+                  <span class="timeline__meta">2023 — 2025</span>
+                </div>
+                <p class="timeline__text">Handled tickets, data updates, and process improvements.</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <div class="timeline__row">
+                  <h3 class="timeline__title">Student / Self-learning</h3>
+                  <span class="timeline__meta">2020 — 2023</span>
+                </div>
+                <p class="timeline__text">Built systems and habits for remote work productivity.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="projects" class="section section--alt">
+        <div class="container">
+          <div class="section__head section__headRow">
+            <div>
+              <h2 class="section__title">Recent Work</h2>
+              <p class="section__subtitle">A few samples. Replace with your actual client/public work.</p>
+            </div>
+            <a class="link link--arrow" href="#contact">Request more samples →</a>
+          </div>
+
+          <div class="cards cards--projects">
+            <article class="project">
+              <div class="project__top">
+                <h3 class="project__title">Lead List + CRM Cleanup</h3>
+                <span class="tag">Sheets</span>
+              </div>
+              <p class="project__text">
+                Organized 1,200+ leads, removed duplicates, added missing fields, and built a simple dashboard.
+              </p>
+              <div class="project__links">
+                <a class="link" href="#" target="_blank" rel="noreferrer">Sample sheet</a>
+                <span class="sep" aria-hidden="true">/</span>
+                <a class="link" href="#" target="_blank" rel="noreferrer">Process doc</a>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project__top">
+                <h3 class="project__title">Inbox + Calendar System</h3>
+                <span class="tag">Gmail</span>
+              </div>
+              <p class="project__text">
+                Labels, filters, templates, and weekly planning cadence to keep priorities clear.
+              </p>
+              <div class="project__links">
+                <a class="link" href="#" target="_blank" rel="noreferrer">SOP</a>
+                <span class="sep" aria-hidden="true">/</span>
+                <a class="link" href="#" target="_blank" rel="noreferrer">Templates</a>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project__top">
+                <h3 class="project__title">Content Calendar + Scheduling</h3>
+                <span class="tag">Canva</span>
+              </div>
+              <p class="project__text">
+                Planned a 30-day content calendar with captions, hashtags, and scheduled posts.
+              </p>
+              <div class="project__links">
+                <a class="link" href="#" target="_blank" rel="noreferrer">Calendar</a>
+                <span class="sep" aria-hidden="true">/</span>
+                <a class="link" href="#" target="_blank" rel="noreferrer">Designs</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="extras" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Certifications & Testimonials</h2>
+            <p class="section__subtitle">Optional section—keep it short and credible.</p>
+          </div>
+
+          <div class="grid2">
+            <div class="panel">
+              <h3 class="panel__title">Certifications</h3>
+              <ul class="list">
+                <li>Google Workspace Productivity — 2025</li>
+                <li>Customer Support Fundamentals — 2024</li>
+                <li>Excel / Sheets Basics — 2023</li>
+              </ul>
+            </div>
+            <div class="panel panel--soft">
+              <h3 class="panel__title">Testimonial</h3>
+              <blockquote class="quote">
+                <p>
+                  “Super reliable VA—fast turnaround, great communication, and everything is organized. Saved me hours
+                  every week.”
+                </p>
+                <footer>— Client Name, Role</footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section section--alt">
+        <div class="container">
+          <div class="section__head section__headRow">
+            <div>
+              <h2 class="section__title">Gallery</h2>
+              <p class="section__subtitle">Add 4–8 screenshots (Canva, Sheets, dashboards, etc.).</p>
+            </div>
+            <button class="btn btn--ghost" type="button" data-open-lightbox>Open</button>
+          </div>
+
+          <div class="gallery" data-gallery>
+            <button class="shot" type="button" data-shot aria-label="Open image 1">
+              <img src="./assets/gallery-1.svg" alt="Work sample: dashboard layout" loading="lazy" />
+            </button>
+            <button class="shot" type="button" data-shot aria-label="Open image 2">
+              <img src="./assets/gallery-2.svg" alt="Work sample: spreadsheet tracker" loading="lazy" />
+            </button>
+            <button class="shot" type="button" data-shot aria-label="Open image 3">
+              <img src="./assets/gallery-3.svg" alt="Work sample: inbox and tasks system" loading="lazy" />
+            </button>
+            <button class="shot" type="button" data-shot aria-label="Open image 4">
+              <img src="./assets/gallery-4.svg" alt="Work sample: content calendar" loading="lazy" />
+            </button>
+            <button class="shot" type="button" data-shot aria-label="Open NCII certificate">
+              <img src="./img/NC2.png" alt="NCII Certificate (TESDA National Certificate II)" loading="lazy" />
+            </button>
+            <button class="shot" type="button" data-shot aria-label="Open Top Student award">
+              <img src="./assets/cert-top-student.svg" alt="Top Student Award (sample)" loading="lazy" />
+            </button>
+            <button class="shot" type="button" data-shot aria-label="Open Dean’s Lister certificate">
+              <img src="./assets/cert-deans-lister.svg" alt="Dean’s Lister Certificate (sample)" loading="lazy" />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Contact</h2>
+            <p class="section__subtitle">Best way to reach me. (Form uses mailto for simplicity.)</p>
+          </div>
+
+          <div class="grid2">
+            <div class="panel panel--soft">
+              <h3 class="panel__title">Quick info</h3>
+              <ul class="list list--spaced">
+                <li><strong>Email:</strong> <a class="link" href="mailto:you@email.com">proilanadolfo.com</a></li>
+                <li><strong>Contact:</strong> 09518841563</li>
+                <li><strong>Availability:</strong> 20–30 hrs/week</li>
+                <li><strong>Timezone:</strong> GMT+8</li>
+                <li><strong>Rate:</strong> $X/hr (negotiable)</li>
+              </ul>
+              <div class="stack">
+                <a class="btn btn--primary" href="mailto:you@email.com?subject=VA%20Inquiry">Email me</a>
+                <a class="btn btn--ghost" href="#" target="_blank" rel="noreferrer">Download CV</a>
+              </div>
+            </div>
+
+            <form class="form panel" action="mailto:you@email.com" method="post" enctype="text/plain">
+              <label class="field">
+                <span class="field__label">Name</span>
+                <input class="field__input" name="name" autocomplete="name" required />
+              </label>
+              <label class="field">
+                <span class="field__label">Email</span>
+                <input class="field__input" name="email" type="email" autocomplete="email" required />
+              </label>
+              <label class="field">
+                <span class="field__label">Message</span>
+                <textarea class="field__input field__input--area" name="message" rows="5" required></textarea>
+              </label>
+              <button class="btn btn--primary" type="submit">Send</button>
+              <p class="form__hint">Tip: If mailto doesn’t open, use the email button on the left.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>© <span data-year></span> Proilan Adolfo. All rights reserved.</p>
+        <a class="link" href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <dialog class="lightbox" data-lightbox aria-label="Image viewer">
+      <div class="lightbox__bar">
+        <p class="lightbox__title">Gallery</p>
+        <button class="btn btn--ghost" type="button" data-close-lightbox>Close</button>
+      </div>
+      <div class="lightbox__body">
+        <div class="lightbox__stage" data-lightbox-stage>
+          <div class="lightbox__ph">Add images in the grid (replace placeholders).</div>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>

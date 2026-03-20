@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="NCII Certificate">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2f7"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <pattern id="grain" width="120" height="120" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="18" r="1.2" fill="#0b1220" opacity="0.04"/>
+      <circle cx="62" cy="40" r="1.0" fill="#0b1220" opacity="0.03"/>
+      <circle cx="98" cy="88" r="1.4" fill="#0b1220" opacity="0.03"/>
+      <circle cx="28" cy="92" r="1.1" fill="#0b1220" opacity="0.03"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="800" fill="#0b0d10"/>
+
+  <rect x="120" y="90" width="960" height="620" rx="28" fill="url(#paper)" filter="url(#shadow)"/>
+  <rect x="120" y="90" width="960" height="620" rx="28" fill="url(#grain)" opacity="0.55"/>
+
+  <rect x="160" y="130" width="880" height="10" rx="5" fill="url(#accent)" opacity="0.85"/>
+  <rect x="160" y="664" width="880" height="10" rx="5" fill="url(#accent)" opacity="0.50"/>
+
+  <text x="600" y="210" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="54" fill="url(#ink)" font-weight="700">
+    NCII Certificate
+  </text>
+  <text x="600" y="252" text-anchor="middle" font-family="Space Mono, ui-monospace, monospace" font-size="18" fill="#334155" opacity="0.9">
+    (Sample preview  replace with your actual certificate photo)
+  </text>
+
+  <text x="600" y="330" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="34" fill="#0b1220" opacity="0.95">
+    Proilan Adolfo
+  </text>
+  <rect x="320" y="350" width="560" height="2" rx="1" fill="#0b1220" opacity="0.12"/>
+
+  <text x="600" y="405" text-anchor="middle" font-family="Space Mono, ui-monospace, monospace" font-size="18" fill="#0b1220" opacity="0.70">
+    National Certificate II (NCII)
+  </text>
+  <text x="600" y="440" text-anchor="middle" font-family="Space Mono, ui-monospace, monospace" font-size="16" fill="#0b1220" opacity="0.55">
+    Competency " Assessment " Verification
+  </text>
+
+  <!-- seals -->
+  <g transform="translate(210 520)">
+    <circle cx="90" cy="90" r="74" fill="#7c3aed" opacity="0.10"/>
+    <circle cx="90" cy="90" r="54" fill="#7c3aed" opacity="0.14"/>
+    <circle cx="90" cy="90" r="36" fill="#7c3aed" opacity="0.18"/>
+    <text x="90" y="98" text-anchor="middle" font-family="Space Mono, ui-monospace, monospace" font-size="18" fill="#7c3aed" font-weight="700" opacity="0.9">NCII</text>
+  </g>
+
+  <g transform="translate(790 520)">
+    <circle cx="90" cy="90" r="74" fill="#22c55e" opacity="0.10"/>
+    <circle cx="90" cy="90" r="54" fill="#22c55e" opacity="0.14"/>
+    <circle cx="90" cy="90" r="36" fill="#22c55e" opacity="0.18"/>
+    <text x="90" y="98" text-anchor="middle" font-family="Space Mono, ui-monospace, monospace" font-size="18" fill="#22c55e" font-weight="700" opacity="0.9">PASS</text>
+  </g>
+
+  <!-- signatures -->
+  <rect x="260" y="610" width="260" height="2" rx="1" fill="#0b1220" opacity="0.18"/>
+  <rect x="680" y="610" width="260" height="2" rx="1" fill="#0b1220" opacity="0.18"/>
+  <text x="390" y="640" text-anchor="middle" font-family="Space Mono, ui-monospace, monospace" font-size="14" fill="#0b1220" opacity="0.55">Assessor</text>
+  <text x="810" y="640" text-anchor="middle" font-family="Space Mono, ui-monospace, monospace" font-size="14" fill="#0b1220" opacity="0.55">Authorized Signatory</text>
+</svg>
+

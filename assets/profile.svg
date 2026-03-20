@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Profile placeholder">
+  <defs>
+    <radialGradient id="g1" cx="30%" cy="25%" r="70%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#7c3aed" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0b0d10" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="80%" cy="80%" r="75%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.32"/>
+      <stop offset="70%" stop-color="#0b0d10" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="28" y="28" width="456" height="456" rx="120" fill="#12161c" />
+  <rect x="28" y="28" width="456" height="456" rx="120" fill="url(#g1)" />
+  <rect x="28" y="28" width="456" height="456" rx="120" fill="url(#g2)" />
+  <rect x="28" y="28" width="456" height="456" rx="120" fill="none" stroke="url(#edge)" stroke-width="2" />
+
+  <circle cx="256" cy="212" r="74" fill="#0f1318" opacity="0.75"/>
+  <path d="M140 410c18-74 66-112 116-112s98 38 116 112" fill="#0f1318" opacity="0.75"/>
+
+  <text x="256" y="292" text-anchor="middle" font-family="Space Mono, ui-monospace, monospace" font-size="78" font-weight="700" fill="#eef2f7" opacity="0.90">
+    PA
+  </text>
+</svg>
